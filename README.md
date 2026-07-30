@@ -1,21 +1,18 @@
 # Impuls
 
-Ein vorbereitetes Phoenix-1.8-Projekt mit Elixir, Postgres und separatem Vue/Vite-Frontend.
-
 ## Spielidee
 
-**Impuls** ist ein kleines Reaktionsspiel:
+Impuls ist ein schnelles Reaktionsspiel. Auf einem Spielfeld leuchten Felder nacheinander auf, und der Spieler muss im richtigen Moment reagieren. Jede richtige Eingabe erhöht die Punktzahl, während Fehler die Runde schneller beenden.
 
-1. Eine Zelle im Energienetz leuchtet auf.
-2. Der Spieler klickt sie moeglichst schnell an.
-3. Schnelle Treffer und Serien geben Bonuspunkte.
-4. Die Runde laeuft endlos weiter, wird aber immer schneller.
-5. Nach 3 verpassten Signalen endet die Runde.
+Das Spiel wird mit der Zeit schwieriger: Die Reaktionszeit wird kürzer, die aktiven Felder wechseln schneller und der Spieler muss konzentriert bleiben. Ziel ist es, möglichst lange durchzuhalten und einen hohen Punktestand zu erreichen.
 
 ## Technischer Plan
 
-1. Basis: Phoenix 1.8, Ecto, Postgres, Tailwind, Bandit.
-2. API: `scores`-Ressource fuer Highscores unter `/api/scores`.
-3. Frontend: Vue 3, TypeScript, Vite mit Proxy auf Phoenix.
-4. Spiel-Loop: lokale Vue-State-Machine fuer Runden, Timer, Streaks und Fehler.
-5. Persistenz: Score speichern und Bestenliste aus Postgres laden.
+Diese Version läuft vollständig im Browser.
+
+- Frontend mit Vue, TypeScript und Tailwind CSS
+- Keine Phoenix- oder Postgres-Verbindung
+- Spielstand wird lokal im Browser gespeichert
+- Deployment über GitHub Pages
+- Responsive Layout ohne nötiges Scrollen während des Spiels
+- Geeignet als kostenlose, direkt spielbare Web-Version
