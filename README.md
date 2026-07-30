@@ -11,7 +11,6 @@ Ein vorbereitetes Phoenix-1.8-Projekt mit Elixir, Postgres und separatem Vue/Vit
 3. Schnelle Treffer und Serien geben Bonuspunkte.
 4. Die Runde laeuft endlos weiter, wird aber immer schneller.
 5. Nach 3 verpassten Signalen endet die Runde.
-6. Das Ergebnis wird ueber Phoenix in Postgres gespeichert.
 
 ## Technischer Plan
 
